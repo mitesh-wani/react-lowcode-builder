@@ -51,8 +51,8 @@ CanvasForge addresses this by giving users an intuitive drag-and-drop canvas wit
 
 ## Live Link
 
-Local development preview:
-- http://localhost:5173/
+
+- [http://localhost:5173/](https://react-lowcode-builder-cnd2-atzsxmy9z-miteshs-projects-82762295.vercel.app/)
 
 If deployed in another environment, update this with your production URL.
 
